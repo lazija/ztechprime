@@ -1,16 +1,22 @@
-import { useEffect } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import Lenis from 'lenis'
 import { About } from './components/About'
 import { Contact } from './components/Contact'
 import { Expertise } from './components/Expertise'
 import { Hero } from './components/Hero'
 import { Nav } from './components/Nav'
+import { Products } from './components/Products'
 import { Process } from './components/Process'
 import { SiteFooter } from './components/SiteFooter'
+import { useLanguage } from './i18n/LanguageProvider'
 import { gsap, ScrollTrigger } from './lib/gsap'
 import { prefersFinePointer, prefersReducedMotion } from './lib/motion'
 
 export default function App() {
+  const { copy } = useLanguage()
+  const [inquiry, setInquiry] = useState('')
+  const onAsk = useCallback((message: string) => setInquiry(message), [])
+
   useEffect(() => {
     const reduced = prefersReducedMotion()
     const lenis =
@@ -81,13 +87,17 @@ export default function App() {
 
   return (
     <div className="min-h-svh bg-paper">
+      <a href="#products" className="skip-link">
+        {copy.aria.skip}
+      </a>
       <Nav />
       <main>
         <Hero />
+        <Products onAsk={onAsk} />
         <Expertise />
         <About />
         <Process />
-        <Contact />
+        <Contact inquiry={inquiry} />
       </main>
       <SiteFooter />
     </div>

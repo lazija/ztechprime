@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import {
   CONTACT_EMAIL,
   CONTACT_EMAIL_HREF,
@@ -7,12 +7,12 @@ import {
   CONTACT_PHONE_HREF,
 } from '../assets/brand'
 import { useLanguage } from '../i18n/LanguageProvider'
-import { mailtoFallback, submitContact } from '../lib/contact'
+import { mailtoFallback, prefillMessage, submitContact } from '../lib/contact'
 import { PoweredBy } from './PoweredBy'
 
 type Status = 'idle' | 'sending' | 'success' | 'error' | 'invalid'
 
-export function Contact() {
+export function Contact({ inquiry }: { inquiry: string }) {
   const { contact } = useLanguage().copy
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -20,6 +20,14 @@ export function Contact() {
   const [message, setMessage] = useState('')
   const [website, setWebsite] = useState('')
   const [status, setStatus] = useState<Status>('idle')
+  const lastInquiry = useRef('')
+
+  useEffect(() => {
+    if (!inquiry) return
+    const previous = lastInquiry.current
+    lastInquiry.current = inquiry
+    setMessage((current) => prefillMessage(current, previous, inquiry))
+  }, [inquiry])
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -79,11 +87,11 @@ export function Contact() {
           <p className="mt-8 text-[15px] text-ink">
             {CONTACT_NAME}
             <span className="text-mute"> · </span>
-            <a className="text-prime hover:opacity-80" href={CONTACT_PHONE_HREF}>
+            <a className="text-prime-deep hover:opacity-80" href={CONTACT_PHONE_HREF}>
               {CONTACT_PHONE}
             </a>
             <span className="text-mute"> · </span>
-            <a className="text-prime hover:opacity-80" href={CONTACT_EMAIL_HREF}>
+            <a className="text-prime-deep hover:opacity-80" href={CONTACT_EMAIL_HREF}>
               {CONTACT_EMAIL}
             </a>
           </p>
@@ -94,7 +102,7 @@ export function Contact() {
 
         <form
           id="project-form"
-          className="flex flex-col gap-5"
+          className="flex scroll-mt-32 flex-col gap-5 md:scroll-mt-28"
           onSubmit={onSubmit}
           noValidate
         >
@@ -172,7 +180,7 @@ export function Contact() {
               {contact.form.error}{' '}
               <button
                 type="button"
-                className="text-prime underline underline-offset-4"
+                className="text-prime-deep underline underline-offset-4"
                 onClick={onMailto}
               >
                 {contact.form.fallback}

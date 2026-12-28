@@ -24,7 +24,8 @@ export function useGsapReveal(
 
       gsap.from(items, {
         y,
-        autoAlpha: 0,
+        // Opacity only: hidden visibility would take links out of the tab order.
+        opacity: 0,
         duration,
         stagger,
         ease: 'power2.out',

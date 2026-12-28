@@ -1,7 +1,6 @@
-import { useCallback, useLayoutEffect, useRef } from 'react'
+import { useCallback, useEffect, useRef } from 'react'
 import { useLanguage } from '../i18n/LanguageProvider'
-import { gsap, ScrollTrigger } from '../lib/gsap'
-import { prefersReducedMotion } from '../lib/motion'
+import { ScrollTrigger } from '../lib/gsap'
 import { useScrollProgress } from '../lib/useScrollProgress'
 import { ScrollLogo, type ScrollLogoHandle } from './ScrollLogo'
 
@@ -17,28 +16,8 @@ export function Hero() {
 
   useScrollProgress(pinRef, onLogoProgress)
 
-  useLayoutEffect(() => {
-    const root = rootRef.current
-    if (!root || prefersReducedMotion()) return
-
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        '.hero-mark-stage',
-        { y: -36, autoAlpha: 0 },
-        { y: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out' },
-      )
-      gsap.from('.hero-copy > *', {
-        y: 18,
-        autoAlpha: 0,
-        duration: 0.7,
-        stagger: 0.08,
-        delay: 0.15,
-        ease: 'power2.out',
-      })
-    }, root)
-
+  useEffect(() => {
     void document.fonts.ready.then(() => ScrollTrigger.refresh())
-    return () => ctx.revert()
   }, [])
 
   return (
@@ -52,7 +31,7 @@ export function Hero() {
           </div>
 
           <div className="hero-copy max-w-xl text-center lg:text-left">
-            <p className="text-[11px] font-semibold tracking-[0.16em] text-prime uppercase md:tracking-[0.2em]">
+            <p className="text-[11px] font-semibold tracking-[0.16em] text-prime-deep uppercase md:tracking-[0.2em]">
               {hero.eyebrow}
             </p>
             <h1 className="mt-4 text-[clamp(2rem,4.6vw,3.65rem)] font-semibold leading-[1.12] tracking-[-0.03em] text-navy">
@@ -67,7 +46,7 @@ export function Hero() {
                 {hero.secondary.label}
               </a>
             </div>
-            <p className="mt-6 text-[13px] tracking-[0.04em] text-silver">{hero.trust}</p>
+            <p className="mt-6 text-[13px] tracking-[0.04em] text-mute">{hero.trust}</p>
           </div>
         </div>
       </div>

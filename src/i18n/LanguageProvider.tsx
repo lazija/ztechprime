@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from 'react'
 import { copies, type Copy } from '../content'
 import {
   detectLocale,
@@ -35,7 +35,13 @@ function applyDocumentLanguage(locale: Locale, copy: Copy) {
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(detectLocale)
+  const [locale, setLocaleState] = useState<Locale>('en')
+
+  // The page is prerendered in English, so the visitor's language is applied right after hydration.
+  useLayoutEffect(() => {
+    setLocaleState(detectLocale())
+    document.documentElement.classList.remove('locale-pending')
+  }, [])
 
   useEffect(() => {
     applyDocumentLanguage(locale, copies[locale])

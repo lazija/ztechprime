@@ -7,8 +7,8 @@ export function Nav() {
   const { copy } = useLanguage()
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 border-b border-navy/10 bg-paper/95 text-ink backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 md:px-10 md:py-4">
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-navy/10 bg-paper/95 text-ink md:px-10 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 md:px-0 md:py-4">
         <a href="#top" className="flex min-w-0 items-center gap-2.5" aria-label={copy.aria.brand}>
           <BrandMark className="h-8 w-10 shrink-0 object-contain" />
           <span className="leading-tight">

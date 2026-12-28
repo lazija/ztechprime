@@ -20,7 +20,13 @@ npm run dev
 
 The app listens on [http://127.0.0.1:47291](http://127.0.0.1:47291).
 
-`npm run build` type-checks and writes a production bundle to `dist/`. `npm run preview` serves that bundle.
+`npm run build` type-checks, writes a production bundle to `dist/` and prerenders the English page into `dist/index.html`, so search engines and link previews see the text. Other languages are applied in the browser. `npm run preview` serves that bundle.
+
+## Products
+
+The Products section presents Nexora, Sentinel and Strofa. Links, logos and screenshots are in `src/products.ts`; the text is under `products` in `src/content.ts`, in all three languages.
+
+Screenshots live in `src/assets/products` as WebP: 1600×1000 for a computer, 640×1385 for a phone. `-en` is shown in English, `-bs` in Bosnian and Serbian. They were taken from local copies of the products with demo data. Never use a screen with real client data.
 
 ## Contact form
 
@@ -49,4 +55,4 @@ curl -sS -X POST http://127.0.0.1:47291/api/contact \
 
 ## What you should see
 
-The hero keeps the circuit Z mark. On scroll, its separate parts move apart and assemble again while the page keeps moving into the copy and Expertise. Reduced-motion preferences skip the scrub.
+The hero keeps the circuit Z mark. On scroll, its separate parts move apart and assemble again while the page keeps moving into the copy and Products. Reduced-motion preferences skip the scrub.

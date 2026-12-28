@@ -6,6 +6,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f6fb" />
     <title>ztech prime | IT Consulting, Custom Software &amp; SaaS Development</title>
     <meta
       name="description"
@@ -25,6 +26,9 @@
       content="ztech prime helps businesses solve complex IT challenges, build reliable custom software, modernize systems, and develop scalable SaaS products."
     />
     <meta property="og:image" content="https://ztechprime.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ztech prime and its products Nexora, Sentinel and Strofa" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -38,35 +42,77 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "ztech prime",
-        "url": "https://ztechprime.com/",
-        "image": "https://ztechprime.com/og.png",
-        "description": "ztech prime helps businesses solve complex IT challenges, build reliable custom software, modernize systems, and develop scalable SaaS products.",
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "ztech solutions"
-        },
-        "areaServed": "Worldwide",
-        "serviceType": [
-          "IT consulting",
-          "Custom software development",
-          "SaaS product engineering",
-          "System integrations"
-        ],
-        "email": "sasa@ztechprime.com",
-        "telephone": "+38765637148",
-        "founder": {
-          "@type": "Person",
-          "name": "Saša Lazić"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "sales",
-          "email": "sasa@ztechprime.com",
-          "telephone": "+38765637148",
-          "availableLanguage": ["en", "bs", "sr"]
-        }
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "name": "ztech prime",
+            "url": "https://ztechprime.com/",
+            "image": "https://ztechprime.com/og.png",
+            "description": "ztech prime helps businesses solve complex IT challenges, build reliable custom software, modernize systems, and develop scalable SaaS products.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "ztech solutions"
+            },
+            "areaServed": "Worldwide",
+            "serviceType": [
+              "IT consulting",
+              "Custom software development",
+              "SaaS product engineering",
+              "System integrations"
+            ],
+            "email": "sasa@ztechprime.com",
+            "telephone": "+38765637148",
+            "founder": {
+              "@type": "Person",
+              "name": "Saša Lazić"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "sasa@ztechprime.com",
+              "telephone": "+38765637148",
+              "availableLanguage": [
+                "en",
+                "bs",
+                "sr"
+              ]
+            },
+            "@id": "https://ztechprime.com/#business"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Nexora",
+            "url": "https://nexora-desk.com/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "A portal where citizens file requests online and staff process them in one place.",
+            "creator": {
+              "@id": "https://ztechprime.com/#business"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "ZTech Sentinel",
+            "url": "https://sentinel.ztechprime.com/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Self-hosted discovery and monitoring of computers and network devices, with an audit log.",
+            "creator": {
+              "@id": "https://ztechprime.com/#business"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Strofa",
+            "url": "https://strofa.ztechprime.com/",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Web",
+            "description": "A player that plays the first verse and chorus of a YouTube song, then blends into the next one.",
+            "creator": {
+              "@id": "https://ztechprime.com/#business"
+            }
+          }
+        ]
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -75,6 +121,19 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script>
+      // The page arrives in English. Keep it hidden until the visitor's own language is applied.
+      try {
+        var saved = localStorage.getItem('ztechprime-lang')
+        var lang = /^(en|bs|sr)$/.test(saved) ? saved : navigator.language.slice(0, 2).toLowerCase()
+        if (/^(bs|hr|sr)$/.test(lang)) {
+          document.documentElement.classList.add('locale-pending')
+          setTimeout(function () {
+            document.documentElement.classList.remove('locale-pending')
+          }, 2500)
+        }
+      } catch (error) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,4 +1,4 @@
-import zMark from './z-mark.png'
+import zMark from './z-mark.webp'
 
 export const brandImages = {
   mark: zMark,

@@ -9,7 +9,7 @@ export function SectionHeading({
 }) {
   return (
     <div className="max-w-3xl">
-      <p className="text-[11px] font-semibold tracking-[0.22em] text-prime uppercase">
+      <p className="text-[11px] font-semibold tracking-[0.22em] text-prime-deep uppercase">
         {label}
       </p>
       <h2 className="mt-4 max-w-[18em] text-[clamp(1.85rem,4.2vw,3.15rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-navy">

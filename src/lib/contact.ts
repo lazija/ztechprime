@@ -93,3 +93,9 @@ export function mailtoFallback(
   )
   window.location.href = `mailto:${address}?subject=${subject}&body=${body}`
 }
+
+/** Puts a product question in the message field, unless the visitor has already written something. */
+export function prefillMessage(current: string, previousPrefill: string, next: string): string {
+  const untouched = current.trim() === '' || current === previousPrefill
+  return untouched ? next : current
+}

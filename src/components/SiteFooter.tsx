@@ -32,11 +32,11 @@ export function SiteFooter() {
         <p className="text-[12px] tracking-wide text-mute">
           {CONTACT_NAME}
           {' · '}
-          <a className="text-prime" href={CONTACT_PHONE_HREF}>
+          <a className="text-prime-deep" href={CONTACT_PHONE_HREF}>
             {CONTACT_PHONE}
           </a>
           {' · '}
-          <a className="text-prime" href={CONTACT_EMAIL_HREF}>
+          <a className="text-prime-deep" href={CONTACT_EMAIL_HREF}>
             {CONTACT_EMAIL}
           </a>
         </p>

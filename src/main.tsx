@@ -1,13 +1,9 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.tsx'
-import { LanguageProvider } from './i18n/LanguageProvider.tsx'
+import { Root } from './Root.tsx'
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <LanguageProvider>
-      <App />
-    </LanguageProvider>
-  </StrictMode>,
-)
+const container = document.getElementById('root')!
+
+// `npm run build` prerenders the page into #root. The dev server leaves it empty.
+if (container.firstElementChild) hydrateRoot(container, <Root />)
+else createRoot(container).render(<Root />)

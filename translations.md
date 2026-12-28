@@ -17,7 +17,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Powered by: Powered by
 - Parent: ztech solutions
 - Aria: ztech prime, powered by ztech solutions
-- Nav: Expertise · How we work · About · Contact
+- Nav: Products · Expertise · How we work · About · Contact
 - Header CTA: Discuss your project
 
 ### SEO
@@ -29,8 +29,50 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Headline: Turn complex technology into business momentum.
 - Body: ztech prime helps businesses solve critical IT challenges, build reliable custom software, and turn SaaS ideas into scalable products—from strategy and architecture to delivery.
 - Primary CTA: Discuss your project
-- Secondary CTA: Explore our expertise
+- Secondary CTA: See our products
 - Trust: Direct senior expertise · Practical solutions · End-to-end delivery
+
+### Products
+- Label: Our products
+- Heading: Three products we design, build and run ourselves.
+- Intro: The approach we bring to client work, applied to our own software. All three are made by Saša Lazić and ztech prime.
+- Note: Real product screens with demo data.
+
+**Nexora** — Citizens file online, staff process in one place.
+- For municipalities, institutions and utilities
+- The counter, without the queue.
+- An organisation gets its own portal. A citizen finds a service, files the request and follows it to the outcome. Staff work through the same cases on the other side.
+- Points:
+  - Online or at the counter — Both routes end up in the same case queue.
+  - Deadlines in sight — The queue shows what is late and what is due.
+  - Documents people can check — Issued papers carry a number and a verification code.
+  - Council sessions live — Agenda, attendance, speaking time and voting on screen.
+- Views: Citizen portal · Case queue
+- Visit Nexora · Ask for a Nexora demo
+
+**Sentinel** — Every computer and network device, in one console.
+- For IT teams that look after offices and servers
+- Know what is on your network, and how it is doing.
+- ZTech Sentinel finds devices in the networks you approve, watches Windows and Linux computers, and raises an alert when something needs a person. You host it yourself.
+- Points:
+  - Discovery with permission — Nothing is scanned until an administrator approves the range.
+  - Health at a glance — CPU, memory, disk and software inventory for each computer.
+  - Remote control is off by default — An administrator allows it for each computer.
+  - A record of what was done — Administrative actions are written to an audit log.
+- Views: Dashboard · Devices
+- Sign in to Sentinel · Ask for a Sentinel demo
+
+**Strofa** — The first verse and chorus of every song, then the next.
+- For parties, long drives and impatient listeners
+- Only the best part of every song.
+- Strofa plays the first verse and the first chorus of a YouTube song, then blends into the next one. Open it in the browser and press play.
+- Points:
+  - Finds the verse and chorus — Both parts are marked on the timeline.
+  - Blends like a DJ — On a computer, one song fades out while the next comes in.
+  - Everyone adds songs — Open a room and guests add to the list from their phones.
+  - Your list stays with you — Save it to an account or share it with one link.
+- Views: Computer · Phone
+- Open Strofa · Ask about Strofa
 
 ### Expertise
 - Label: What we do
@@ -90,7 +132,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Powered by: Powered by *(ili: Pokreće)*
 - Parent: ztech solutions
 - Aria: ztech prime, powered by ztech solutions
-- Nav: Ekspertiza · Kako radimo · O nama · Kontakt
+- Nav: Proizvodi · Ekspertiza · Kako radimo · O nama · Kontakt
 - Header CTA: Razgovarajmo o projektu
 
 ### SEO
@@ -102,8 +144,50 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Headline: Pretvorite složenu tehnologiju u poslovni zamah.
 - Body: ztech prime pomaže kompanijama da riješe kritične IT izazove, izgrade pouzdan custom software i pretvore SaaS ideje u proizvode koji skaliraju — od strategije i arhitekture do isporuke.
 - Primary CTA: Razgovarajmo o projektu
-- Secondary CTA: Pogledajte ekspertizu
+- Secondary CTA: Pogledajte proizvode
 - Trust: Direktna seniorska ekspertiza · Praktična rješenja · Isporuka od početka do kraja
+
+### Proizvodi
+- Label: Naši proizvodi
+- Heading: Tri proizvoda koja sami osmišljavamo, gradimo i održavamo.
+- Intro: Isti pristup koji donosimo klijentima, primijenjen na vlastiti software. Sva tri rade Saša Lazić i ztech prime.
+- Note: Stvarni ekrani proizvoda, sa demo podacima.
+
+**Nexora** — Građani predaju online, služba obrađuje na jednom mjestu.
+- Za opštine, ustanove i komunalna preduzeća
+- Šalter, bez reda pred šalterom.
+- Organizacija dobija svoj portal. Građanin pronađe uslugu, preda zahtjev i prati ga do ishoda. Služba s druge strane radi na istim predmetima.
+- Stavke:
+  - Online ili na šalteru — Oba puta vode u isti red predmeta.
+  - Rokovi na vidiku — Red pokazuje šta kasni i šta uskoro ističe.
+  - Dokumenti koji se mogu provjeriti — Izdati akt ima broj i kod za provjeru.
+  - Sjednice skupštine uživo — Dnevni red, prisustvo, vrijeme govornika i glasanje na ekranu.
+- Prikazi: Portal za građane · Red predmeta
+- Posjetite Nexoru · Zatražite demo Nexore
+
+**Sentinel** — Svi računari i mrežni uređaji u jednoj konzoli.
+- Za IT timove koji brinu o kancelarijama i serverima
+- Znajte šta je na mreži i u kakvom je stanju.
+- ZTech Sentinel pronalazi uređaje u mrežama koje odobrite, prati Windows i Linux računare i javlja kad nešto traži čovjeka. Radi na vašem serveru.
+- Stavke:
+  - Otkrivanje uz dozvolu — Ništa se ne skenira dok administrator ne odobri opseg.
+  - Stanje na prvi pogled — CPU, memorija, disk i popis programa za svaki računar.
+  - Udaljena kontrola je isključena — Administrator je dozvoljava za svaki računar posebno.
+  - Trag o svemu što je urađeno — Administratorske radnje se upisuju u audit zapis.
+- Prikazi: Kontrolna tabla · Uređaji
+- Prijava na Sentinel · Zatražite demo Sentinela
+
+**Strofa** — Prva strofa i prvi refren svake pjesme, pa sljedeća.
+- Za žurke, duge vožnje i nestrpljive slušaoce
+- Samo najbolji dio svake pjesme.
+- Strofa pusti prvu strofu i prvi refren YouTube pjesme, pa se pretopi u sljedeću. Otvorite je u pregledniku i pritisnite play.
+- Stavke:
+  - Pronalazi strofu i refren — Oba dijela su označena na traci pjesme.
+  - Pretapa kao DJ — Na računaru se jedna pjesma stišava dok druga ulazi.
+  - Pjesme dodaju svi — Otvorite sobu i gosti dodaju pjesme sa svog telefona.
+  - Lista ostaje vaša — Sačuvajte je na nalogu ili podijelite jednim linkom.
+- Prikazi: Računar · Telefon
+- Otvorite Strofu · Pitajte za Strofu
 
 ### Ekspertiza
 - Label: Šta radimo
@@ -163,7 +247,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Powered by: Powered by *(или: Покреће)*
 - Parent: ztech solutions
 - Aria: ztech prime, powered by ztech solutions
-- Nav: Експертиза · Како радимо · О нама · Контакт
+- Nav: Производи · Експертиза · Како радимо · О нама · Контакт
 - Header CTA: Хајде да разговарамо о пројекту
 
 ### SEO
@@ -175,8 +259,50 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 - Headline: Претворите сложену технологију у пословни замах.
 - Body: ztech prime помаже компанијама да реше критичне IT изазове, изграде поуздан custom software и претворе SaaS идеје у производе који скалирају — од стратегије и архитектуре до испоруке.
 - Primary CTA: Хајде да разговарамо о пројекту
-- Secondary CTA: Погледајте експертизу
+- Secondary CTA: Погледајте производе
 - Trust: Директна сениорска експертиза · Практична решења · Испорука од почетка до краја
+
+### Производи
+- Label: Наши производи
+- Heading: Три производа која сами осмишљавамо, градимо и одржавамо.
+- Intro: Исти приступ који доносимо клијентима, примењен на сопствени software. Сва три раде Саша Лазић и ztech prime.
+- Note: Стварни екрани производа, са демо подацима.
+
+**Nexora** — Грађани предају онлајн, служба обрађује на једном месту.
+- За општине, установе и комунална предузећа
+- Шалтер, без реда пред шалтером.
+- Организација добија свој портал. Грађанин пронађе услугу, преда захтев и прати га до исхода. Служба с друге стране ради на истим предметима.
+- Ставке:
+  - Онлајн или на шалтеру — Оба пута воде у исти ред предмета.
+  - Рокови на видику — Ред показује шта касни и шта ускоро истиче.
+  - Документи који се могу проверити — Издати акт има број и код за проверу.
+  - Седнице скупштине уживо — Дневни ред, присуство, време говорника и гласање на екрану.
+- Прикази: Портал за грађане · Ред предмета
+- Посетите Nexora портал · Затражите демо за Nexora
+
+**Sentinel** — Сви рачунари и мрежни уређаји у једној конзоли.
+- За IT тимове који брину о канцеларијама и серверима
+- Знајте шта је на мрежи и у каквом је стању.
+- ZTech Sentinel проналази уређаје у мрежама које одобрите, прати Windows и Linux рачунаре и јавља кад нешто тражи човека. Ради на вашем серверу.
+- Ставке:
+  - Откривање уз дозволу — Ништа се не скенира док администратор не одобри опсег.
+  - Стање на први поглед — CPU, меморија, диск и попис програма за сваки рачунар.
+  - Удаљена контрола је искључена — Администратор је дозвољава за сваки рачунар посебно.
+  - Траг о свему што је урађено — Администраторске радње се уписују у audit запис.
+- Прикази: Контролна табла · Уређаји
+- Пријава на Sentinel · Затражите демо за Sentinel
+
+**Strofa** — Прва строфа и први рефрен сваке песме, па следећа.
+- За журке, дуге вожње и нестрпљиве слушаоце
+- Само најбољи део сваке песме.
+- Strofa пусти прву строфу и први рефрен YouTube песме, па се претопи у следећу. Отворите је у прегледачу и притисните play.
+- Ставке:
+  - Проналази строфу и рефрен — Оба дела су означена на траци песме.
+  - Претапа као DJ — На рачунару се једна песма стишава док друга улази.
+  - Песме додају сви — Отворите собу и гости додају песме са свог телефона.
+  - Листа остаје ваша — Сачувајте је на налогу или поделите једним линком.
+- Прикази: Рачунар · Телефон
+- Отворите Strofa плејер · Питајте за Strofa плејер
 
 ### Експертиза
 - Label: Шта радимо

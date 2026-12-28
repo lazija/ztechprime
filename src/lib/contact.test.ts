@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import {
+  prefillMessage,
   acceptedContactResponse,
   resolveContactEndpoint,
   validateContact,
@@ -43,4 +44,10 @@ test('contact honeypot is not a website autofill field', () => {
   const src = readFileSync(new URL('../components/Contact.tsx', import.meta.url), 'utf8')
   assert.doesNotMatch(src, /name="website"/)
   assert.match(src, /name="hp_url"/)
+})
+
+test('a product question fills an untouched message and never overwrites the visitor', () => {
+  assert.equal(prefillMessage('', '', 'Demo A'), 'Demo A')
+  assert.equal(prefillMessage('Demo A', 'Demo A', 'Demo B'), 'Demo B')
+  assert.equal(prefillMessage('Demo A, on Friday', 'Demo A', 'Demo B'), 'Demo A, on Friday')
 })
