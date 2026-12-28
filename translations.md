@@ -35,7 +35,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 ### Products
 - Label: Our products
 - Heading: Three products we design, build and run ourselves.
-- Intro: The approach we bring to client work, applied to our own software. All three are made by Saša Lazić and ztech prime.
+- Intro: The approach we bring to client work, applied to our own software. All three are ztech solutions products under the ztech prime brand.
 - Note: Real product screens with demo data.
 
 **Nexora** — Citizens file online, staff process in one place.
@@ -150,7 +150,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 ### Proizvodi
 - Label: Naši proizvodi
 - Heading: Tri proizvoda koja sami osmišljavamo, gradimo i održavamo.
-- Intro: Isti pristup koji donosimo klijentima, primijenjen na vlastiti software. Sva tri rade Saša Lazić i ztech prime.
+- Intro: Isti pristup koji donosimo klijentima, primijenjen na vlastiti software. Sva tri su proizvodi kompanije ztech solutions, pod brendom ztech prime.
 - Note: Stvarni ekrani proizvoda, sa demo podacima.
 
 **Nexora** — Građani predaju online, služba obrađuje na jednom mjestu.
@@ -265,7 +265,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
 ### Производи
 - Label: Наши производи
 - Heading: Три производа која сами осмишљавамо, градимо и одржавамо.
-- Intro: Исти приступ који доносимо клијентима, примењен на сопствени software. Сва три раде Саша Лазић и ztech prime.
+- Intro: Исти приступ који доносимо клијентима, примењен на сопствени software. Сва три су производи компаније ztech solutions, под брендом ztech prime.
 - Note: Стварни екрани производа, са демо подацима.
 
 **Nexora** — Грађани предају онлајн, служба обрађује на једном месту.

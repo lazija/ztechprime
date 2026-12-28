@@ -36,7 +36,7 @@ const en = {
     label: 'Our products',
     title: 'Three products we design, build and run ourselves.',
     intro:
-      'The approach we bring to client work, applied to our own software. All three are made by Saša Lazić and ztech prime.',
+      'The approach we bring to client work, applied to our own software. All three are ztech solutions products under the ztech prime brand.',
     switchLabel: 'Choose a view',
     demoNote: 'Real product screens with demo data.',
     items: {
@@ -227,7 +227,7 @@ const bs: Copy = {
     label: 'Naši proizvodi',
     title: 'Tri proizvoda koja sami osmišljavamo, gradimo i održavamo.',
     intro:
-      'Isti pristup koji donosimo klijentima, primijenjen na vlastiti software. Sva tri rade Saša Lazić i ztech prime.',
+      'Isti pristup koji donosimo klijentima, primijenjen na vlastiti software. Sva tri su proizvodi kompanije ztech solutions, pod brendom ztech prime.',
     switchLabel: 'Izaberite prikaz',
     demoNote: 'Stvarni ekrani proizvoda, sa demo podacima.',
     items: {
@@ -416,7 +416,7 @@ const sr: Copy = {
     label: 'Наши производи',
     title: 'Три производа која сами осмишљавамо, градимо и одржавамо.',
     intro:
-      'Исти приступ који доносимо клијентима, примењен на сопствени software. Сва три раде Саша Лазић и ztech prime.',
+      'Исти приступ који доносимо клијентима, примењен на сопствени software. Сва три су производи компаније ztech solutions, под брендом ztech prime.',
     switchLabel: 'Изаберите приказ',
     demoNote: 'Стварни екрани производа, са демо подацима.',
     items: {
