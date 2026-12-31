@@ -1,8 +1,8 @@
 import nexoraLogo from './assets/products/nexora-logo.webp'
 import nexoraPortalBs from './assets/products/nexora-portal-bs.webp'
 import nexoraPortalEn from './assets/products/nexora-portal-en.webp'
-import nexoraQueueBs from './assets/products/nexora-queue-bs.webp'
-import nexoraQueueEn from './assets/products/nexora-queue-en.webp'
+import nexoraOverviewBs from './assets/products/nexora-overview-bs.webp'
+import nexoraOverviewEn from './assets/products/nexora-overview-en.webp'
 import sentinelLogo from './assets/products/sentinel-logo.svg'
 import sentinelDashboardBs from './assets/products/sentinel-dashboard-bs.webp'
 import sentinelDashboardEn from './assets/products/sentinel-dashboard-en.webp'
@@ -38,7 +38,7 @@ export const products: Product[] = [
     logo: { src: nexoraLogo, width: 905, height: 191, wordmark: true },
     shots: [
       { en: nexoraPortalEn, local: nexoraPortalBs },
-      { en: nexoraQueueEn, local: nexoraQueueBs },
+      { en: nexoraOverviewEn, local: nexoraOverviewBs },
     ],
   },
   {

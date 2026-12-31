@@ -26,7 +26,7 @@ The app listens on [http://127.0.0.1:47291](http://127.0.0.1:47291).
 
 The Products section presents Nexora, Sentinel and Strofa. Links, logos and screenshots are in `src/products.ts`; the text is under `products` in `src/content.ts`, in all three languages.
 
-Screenshots live in `src/assets/products` as WebP: 1600×1000 for a computer, 640×1385 for a phone. `-en` is shown in English, `-bs` in Bosnian and Serbian. They were taken from local copies of the products with demo data. Never use a screen with real client data.
+Screenshots live in `src/assets/products` as WebP: 1600×1000 for a computer, 640×1385 for a phone. `-en` is shown in English, `-bs` in Bosnian and Serbian. They were taken from local copies of the products with demo data. Nexora shows the made-up “Opština Primjer” (“Example Municipality” in English), as on nexora-desk.com. Never use a screen with real client data.
 
 ## Contact form
 

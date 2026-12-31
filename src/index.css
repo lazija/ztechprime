@@ -411,6 +411,37 @@ header .btn-primary {
   scroll-margin-top: 7.5rem;
 }
 
+.product-nexora {
+  --bg: linear-gradient(155deg, #0b2a3a 20%, #0d4f57 100%);
+  --fg: #ffffff;
+  --soft: #b9d0d4;
+  --line: rgba(185, 208, 212, 0.26);
+  --accent: #7fe3cf;
+  --on-accent: #0b2a3a;
+  position: relative;
+  isolation: isolate;
+}
+
+/* The two strokes of the Nexora sign, as on nexora-desk.com. */
+.product-nexora::before,
+.product-nexora::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: -20%;
+  right: -4%;
+  width: 34%;
+  height: 90%;
+  background: linear-gradient(180deg, rgb(20 224 178 / 0.26), rgb(20 224 178 / 0.03));
+  clip-path: polygon(0 0, 38% 0, 100% 100%, 62% 100%);
+}
+
+.product-nexora::after {
+  top: 22%;
+  right: 22%;
+  background: linear-gradient(180deg, rgb(20 104 255 / 0.03), rgb(20 104 255 / 0.32));
+}
+
 .product-sentinel {
   --bg: #0a1016;
   --fg: #f1f6f4;

@@ -47,7 +47,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
   - Deadlines in sight — The queue shows what is late and what is due.
   - Documents people can check — Issued papers carry a number and a verification code.
   - Council sessions live — Agenda, attendance, speaking time and voting on screen.
-- Views: Citizen portal · Case queue
+- Views: Citizen portal · Staff overview
 - Visit Nexora · Ask for a Nexora demo
 
 **Sentinel** — Every computer and network device, in one console.
@@ -162,7 +162,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
   - Rokovi na vidiku — Red pokazuje šta kasni i šta uskoro ističe.
   - Dokumenti koji se mogu provjeriti — Izdati akt ima broj i kod za provjeru.
   - Sjednice skupštine uživo — Dnevni red, prisustvo, vrijeme govornika i glasanje na ekranu.
-- Prikazi: Portal za građane · Red predmeta
+- Prikazi: Portal za građane · Pregled za službu
 - Posjetite Nexoru · Zatražite demo Nexore
 
 **Sentinel** — Svi računari i mrežni uređaji u jednoj konzoli.
@@ -277,7 +277,7 @@ Srpski = ekavica, ćirilica. Bosanski = ijekavica, latinica.
   - Рокови на видику — Ред показује шта касни и шта ускоро истиче.
   - Документи који се могу проверити — Издати акт има број и код за проверу.
   - Седнице скупштине уживо — Дневни ред, присуство, време говорника и гласање на екрану.
-- Прикази: Портал за грађане · Ред предмета
+- Прикази: Портал за грађане · Преглед за службу
 - Посетите Nexora портал · Затражите демо за Nexora
 
 **Sentinel** — Сви рачунари и мрежни уређаји у једној конзоли.
