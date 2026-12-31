@@ -35,7 +35,7 @@ export const products: Product[] = [
     id: 'nexora',
     href: 'https://nexora-desk.com/',
     lead: 'visit',
-    logo: { src: nexoraLogo, width: 905, height: 191, wordmark: true },
+    logo: { src: nexoraLogo, width: 410, height: 96, wordmark: true },
     shots: [
       { en: nexoraPortalEn, local: nexoraPortalBs },
       { en: nexoraOverviewEn, local: nexoraOverviewBs },
