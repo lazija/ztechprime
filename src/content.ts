@@ -53,8 +53,8 @@ const en = {
           { title: 'Council sessions live', body: 'Agenda, attendance, speaking time and voting on screen.' },
         ],
         views: [
-          { label: 'Citizen portal', alt: 'Nexora citizen portal of a demo municipality, with search and a list of services' },
-          { label: 'Case queue', alt: 'Nexora staff queue listing cases with applicant, status and the person handling each one' },
+          { label: 'Citizen portal', alt: 'Nexora citizen portal of a made-up municipality, with search and a list of services' },
+          { label: 'Staff overview', alt: 'Nexora staff overview with counts of open cases and the next ones due, each with applicant, status, deadline and handler' },
         ],
         link: 'Visit Nexora',
         ask: 'Ask for a Nexora demo',
@@ -244,8 +244,8 @@ const bs: Copy = {
           { title: 'Sjednice skupštine uživo', body: 'Dnevni red, prisustvo, vrijeme govornika i glasanje na ekranu.' },
         ],
         views: [
-          { label: 'Portal za građane', alt: 'Nexora portal demo opštine za građane, s pretragom i listom usluga' },
-          { label: 'Red predmeta', alt: 'Nexora red predmeta za službu, s podnosiocem, statusom i osobom koja obrađuje' },
+          { label: 'Portal za građane', alt: 'Nexora portal izmišljene opštine za građane, s pretragom i listom usluga' },
+          { label: 'Pregled za službu', alt: 'Nexora pregled za službu: broj otvorenih predmeta i sljedeći za obradu, s podnosiocem, statusom, rokom i osobom koja obrađuje' },
         ],
         link: 'Posjetite Nexoru',
         ask: 'Zatražite demo Nexore',
@@ -433,8 +433,8 @@ const sr: Copy = {
           { title: 'Седнице скупштине уживо', body: 'Дневни ред, присуство, време говорника и гласање на екрану.' },
         ],
         views: [
-          { label: 'Портал за грађане', alt: 'Nexora портал демо општине за грађане, с претрагом и листом услуга' },
-          { label: 'Ред предмета', alt: 'Nexora ред предмета за службу, с подносиоцем, статусом и особом која обрађује' },
+          { label: 'Портал за грађане', alt: 'Nexora портал измишљене општине за грађане, с претрагом и листом услуга' },
+          { label: 'Преглед за службу', alt: 'Nexora преглед за службу: број отворених предмета и следећи за обраду, с подносиоцем, статусом, роком и особом која обрађује' },
         ],
         link: 'Посетите Nexora портал',
         ask: 'Затражите демо за Nexora',
