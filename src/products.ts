@@ -3,7 +3,7 @@ import nexoraPortalBs from './assets/products/nexora-portal-bs.webp'
 import nexoraPortalEn from './assets/products/nexora-portal-en.webp'
 import nexoraQueueBs from './assets/products/nexora-queue-bs.webp'
 import nexoraQueueEn from './assets/products/nexora-queue-en.webp'
-import sentinelLogo from './assets/products/sentinel-logo.svg'
+import sentinelLogo from './assets/products/sentinel-logo.webp'
 import sentinelDashboardBs from './assets/products/sentinel-dashboard-bs.webp'
 import sentinelDashboardEn from './assets/products/sentinel-dashboard-en.webp'
 import sentinelDevicesBs from './assets/products/sentinel-devices-bs.webp'
@@ -45,7 +45,7 @@ export const products: Product[] = [
     id: 'sentinel',
     href: 'https://sentinel.ztechprime.com/',
     lead: 'ask',
-    logo: { src: sentinelLogo, width: 64, height: 64, wordmark: false },
+    logo: { src: sentinelLogo, width: 169, height: 192, wordmark: false },
     shots: [
       { en: sentinelDashboardEn, local: sentinelDashboardBs },
       { en: sentinelDevicesEn, local: sentinelDevicesBs },
